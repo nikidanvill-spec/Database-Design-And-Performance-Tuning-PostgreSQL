@@ -27,3 +27,10 @@ real-time reporting.
 ## Notes
 This was completed as graduate coursework. The Assignment 2 report includes before/after
 benchmarking showing the performance improvement from indexing and query rewriting.
+
+## Entity Relationship Diagram (ERD)
+This schema supports order tracking, inventory management, and customer sales reporting.
+
+<img width="463" height="709" alt="ERD" src="https://github.com/user-attachments/assets/e3624b61-6270-4203-832a-e476c81fdcf8" />
+
+
