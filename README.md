@@ -36,14 +36,15 @@ find which one actually performs at scale, then fixes the slow ones.
 - Writing and optimizing complex SQL queries
 
 ## Repository contents
-- `Design_Specification.pdf` - database design brief
-- `Database_Design_Schema.sql` – schema and design implementation
-- `Database_Design_Report.pdf` – written report for Assignment 1
-- `Performance_Tuning_Specification.pdf` – performance tuning brief
-- `Optimized_Queries.sql` – optimized queries
-- `Trigger_Implementation.sql` – trigger implementation
-- `Performance_Tuning_Report.pdf` – full write-up of the diagnosis,
-  tuning approach, and results
+Database-Design-Performance-Tuning/
+├── Database_Design_Report.pdf          # Written report for Assignment 1
+├── Database_Design_Schema.sql          # Schema and design implementation
+├── Design_Specification.pdf            # Database design brief
+├── Optimized_Queries.sql               # Optimized queries
+├── Performance_Tuning_Report.pdf       # Diagnosis, tuning approach, and results
+├── Performance_Tuning_Specification.pdf# Performance tuning brief
+├── Trigger_Implementation.sql          # Trigger implementation
+└── README.md                           # Project overview and documentation
 
 
 ## Entity Relationship Diagram (ERD)
