@@ -36,16 +36,18 @@ find which one actually performs at scale, then fixes the slow ones.
 - Writing and optimizing complex SQL queries
 
 ## Repository contents
-Database-Design-Performance-Tuning/
-├── Database_Design_Report.pdf          # Written report for Assignment 1
-├── Database_Design_Schema.sql          # Schema and design implementation
-├── Design_Specification.pdf            # Database design brief
-├── Optimized_Queries.sql               # Optimized queries
-├── Performance_Tuning_Report.pdf       # Diagnosis, tuning approach, and results
-├── Performance_Tuning_Specification.pdf# Performance tuning brief
-├── Trigger_Implementation.sql          # Trigger implementation
-└── README.md                           # Project overview and documentation
 
+Database-Design-Performance-Tuning/
+├── reports/
+│   ├── Database_Design_Report.pdf           # Written report for Assignment 1
+│   ├── Design_Specification.pdf             # Database design brief
+│   ├── Performance_Tuning_Report.pdf        # Diagnosis, tuning approach, and results
+│   └── Performance_Tuning_Specification.pdf # Performance tuning brief
+├── sql/
+│   ├── Database_Design_Schema.sql           # Schema and design implementation
+│   ├── Optimized_Queries.sql                # Optimized queries
+│   └── Trigger_Implementation.sql           # Trigger implementation
+└── README.md                                # Project overview and documentation
 
 ## Entity Relationship Diagram (ERD)
 This schema supports order tracking, inventory management, and customer sales reporting.
